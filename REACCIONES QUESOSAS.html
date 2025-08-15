@@ -1,0 +1,565 @@
+<!DOCTYPE html>
+<html>
+<head>
+	<title>Ejemplo de reacciones</title>
+	<style>
+		body {
+			background: url(fondo.png);
+			background-size: cover;
+			font-family: Arial Black;
+		}
+		#b1 {
+			position: absolute;
+			top: 0;
+			left: 0;
+			width: 100vw;
+			height: 8vh;
+			background: #4682B4;
+			font-size: 40px;
+			z-index: 100000;
+		}
+		#p1 {
+			position: absolute;
+			top: 0vh;
+			left: 38vw;
+			width: 4vw;
+			height: 8vh;
+			background:url(pan.png);
+			background-size: cover;
+			display: flex;
+			z-index: 100001;
+		}
+		#s1 {
+			position: absolute;
+			top: 2vh;
+			left: 45vw;
+			font-size: 2vw;
+			color: #000000;
+			width: 3vw;
+			height: 5vh;
+			line-height: 5vh;
+			text-align: center;
+			z-index: 100001;
+		}
+		#q1 {
+			position: absolute;
+			top: 0vh;
+			left: 50vw;
+			width: 4vw;
+			height: 8vh;
+			background:url(queso.png);
+			background-size: cover;
+			display: flex;
+			z-index: 100001;
+		}
+		#f1 {
+			position: absolute;
+			top: 2vh;
+			left: 57vw;
+			font-size: 2vw;
+			color: #000000;
+			width: 3vw;
+			height: 5vh;
+			line-height: 5vh;
+			text-align: center;
+			z-index: 100001;
+		}
+		#s2 {
+			position: absolute;
+			top: 1vh;
+			left: 62vw;
+			width: 3vw;
+			height: 6vh;
+			background:url(sandu.png);
+			background-size: contain;
+			display: flex;
+			z-index: 100001;
+		}
+		#r1 {
+    position: absolute;
+    top: 10vh;
+    left: 5vw;
+    width: 45vw;
+    height: 40vh;
+    background: #FFFFFF;
+    z-index: 100000;
+    border: 1px solid #000000;
+    box-sizing: border-box;
+    overflow: hidden;
+    display: flex;
+    flex-wrap: wrap;
+    align-content: flex-start;
+}
+		#f2 {
+			position: absolute;
+			top: 35vh;
+			left: 51vw;
+			background: royalblue;
+			font-size: 2vw;
+			color: #000000;
+			width: 3vw;
+			height: 3vh;
+			line-height: 3vh;
+			text-align: center;
+			z-index: 100000;
+		}
+		#p2 {
+			position: absolute;
+			top: 10vh;
+			left: 55vw;
+			width: 40vw;
+			height: 40vh;
+			background: #FFFFFF;
+			z-index: 100000;
+			border: 1px solid #000000;
+			box-sizing: border-box;
+			overflow: hidden;
+			display: flex;
+			flex-wrap: wrap;
+			align-content: flex-start;
+		}
+		#r2 {
+			position: absolute;
+			top: 52vh;
+			left: 6vw;
+			width: 4vw;
+			height: 9vh;
+			background:url(pan.png);
+			background-size: cover;
+			display: flex;
+			z-index: 100001;
+		}
+		#c1 {
+			position: absolute;
+			top: 52vh;
+			left: 10vw;
+			font-size: 2vw;
+			color: #000000;
+			width: 5vw;
+			height: 5vh;
+			line-height: 5vh;
+			text-align: center;
+			z-index: 100001;
+		}
+		#p3 {
+			position: absolute;
+			top: 54vh;
+			left: 15vw;
+			font-size: 2vw;
+			background: royalblue;
+			color: #000000;
+			width: 3vw;
+			height: 4vh;
+			line-height: 3vh;
+			text-align: center;
+			z-index: 100001;
+		}
+		#m1 {
+			position: absolute;
+			top: 54vh;
+			left: 19vw;
+			font-size: 2vw;
+			background: royalblue;
+			color: #000000;
+			width: 3vw;
+			height: 3vh;
+			line-height: 3vh;
+			text-align: center;
+			z-index: 100001;
+		}
+		#q2 {
+			position: absolute;
+			top: 52vh;
+			left: 23vw;
+			width: 4vw;
+			height: 8vh;
+			background:url(queso.png);
+			background-size: cover;
+			display: flex;
+			z-index: 100001;
+		}
+		#c2 {
+			position: absolute;
+			top: 52vh;
+			left: 27vw;
+			font-size: 2vw;
+			color: #000000;
+			width: 5vw;
+			height: 5vh;
+			line-height: 5vh;
+			text-align: center;
+			z-index: 100001;
+		}
+		#p4 {
+			position: absolute;
+			top: 54vh;
+			left: 32vw;
+			font-size: 2vw;
+			background: royalblue;
+			color: #000000;
+			width: 3vw;
+			height: 4vh;
+			line-height: 3vh;
+			text-align: center;
+			z-index: 100001;
+		}
+		#m2 {
+			position: absolute;
+			top: 54vh;
+			left: 36vw;
+			font-size: 2vw;
+			background: royalblue;
+			color: #000000;
+			width: 3vw;
+			height: 3vh;
+			line-height: 3vh;
+			text-align: center;
+			z-index: 100001;
+		}
+		#l1 {
+			position: absolute;
+			top: 65vh;
+			left: 5vw;
+			font-size: 2vw;
+			color: #000000;
+			width: 45vw;
+			text-align: center;
+			z-index: 100000;
+		}
+		#s3 {
+			position: absolute;
+			top: 52vh;
+			left: 55vw;
+			width: 4vw;
+			height: 8vh;
+			background:url(sandu.png);
+			background-size: cover;
+			display: flex;
+			z-index: 100001;
+		}
+		#c3 {
+			position: absolute;
+			top: 52vh;
+			left: 60vw;
+			font-size: 2vw;
+			color: #000000;
+			width: 5vw;
+			height: 5vh;
+			line-height: 5vh;
+			text-align: center;
+			z-index: 100001;
+		}
+		#e1 {
+			position: absolute;
+			top: 52vh;
+			left: 70vw;
+			width: 4vw;
+			height: 9vh;
+			background:url(pan.png);
+			background-size: cover;
+			display: flex;
+			z-index: 100001;
+		}
+		#c4 {
+			position: absolute;
+			top: 52vh;
+			left: 75vw;
+			font-size: 2vw;
+			color: #000000;
+			width: 5vw;
+			height: 5vh;
+			line-height: 5vh;
+			text-align: center;
+			z-index: 100001;
+		}
+		#e2 {
+			position: absolute;
+			top: 52vh;
+			left: 85vw;
+			width: 4vw;
+			height: 8vh;
+			background:url(queso.png);
+			background-size: cover;
+			display: flex;
+			z-index: 100001;
+		}
+		#c5 {
+			position: absolute;
+			top: 52vh;
+			left: 90vw;
+			font-size: 2vw;
+			color: #000000;
+			width: 5vw;
+			height: 5vh;
+			line-height: 5vh;
+			text-align: center;
+			z-index: 100001;
+		}
+		#l2 {
+			position: absolute;
+			top: 65vh;
+			left: 55vw;
+			font-size: 2vw;
+			color: #000000;
+			width: 15vw;
+			text-align: center;
+			z-index: 100000;
+		}
+		#l3 {
+			position: absolute;
+			top: 65vh;
+			left: 70vw;
+			font-size: 2vw;
+			color: #000000;
+			width: 25vw;
+			text-align: center;
+			z-index: 100000;
+		}
+		#e3 {
+			position: absolute;
+			top: 80vh;
+			left: 40vw;
+			font-size: 2vw;
+			background: #FF0000;
+			color: #FFFFFF;
+			width: 20vw;
+			height: 5vh;
+			line-height: 3vh;
+			text-align: center;
+			z-index: 100000;
+		}
+.hijo {
+    width: 1vw;
+    height: 1.5vh;
+    background: url(pan.png);
+    background-size: cover;
+    display: inline-flex;
+    margin: 2px;
+    font-size: 46px;
+    padding: 4vh;
+    z-index: 100000000;
+    flex-shrink: 1;
+    min-width: 0.5vw;
+    min-height: 0.8vh;
+}
+.hijo2 {
+    width: 0.2vw;
+    height: 0.6vh;
+    background: url(queso.png);
+    background-size: cover;
+    display: inline-flex;
+    margin: 2px;
+    font-size: 46px;
+    padding: 4vh;
+    z-index: 100000000;
+    flex-shrink: 1;
+    min-width: 0.1vw;
+    min-height: 0.3vh;
+}
+.hijo3 {
+    width: 0.2vw;
+    height: 0.6vh;
+    background: url(sandu.png);
+    background-size: cover;
+    display: inline-flex;
+    margin: 2px;
+    font-size: 46px;
+    padding: 4vh;
+    z-index: 100000000;
+    flex-shrink: 1;
+    min-width: 0.1vw;
+    min-height: 0.3vh;
+}
+.producto-pan {
+    width: 1vw;
+    height: 1.5vh;
+    background: url(pan.png);
+    background-size: cover;
+    display: inline-flex;
+    margin: 2px;
+    font-size: 46px;
+    padding: 4vh;
+    z-index: 100000000;
+    flex-shrink: 1;
+    min-width: 0.5vw;
+    min-height: 0.8vh;
+}
+.producto-queso {
+    width: 0.2vw;
+    height: 0.6vh;
+    background: url(queso.png);
+    background-size: cover;
+    display: inline-flex;
+    margin: 2px;
+    font-size: 46px;
+    padding: 4vh;
+    z-index: 100000000;
+    flex-shrink: 1;
+    min-width: 0.1vw;
+    min-height: 0.3vh;
+}
+#eju{
+			position: absolute;
+			top: 85vh;
+			left: 40vw;
+			font-size: 2vw;
+			background: #EE6D6D;
+			color: #FFFFFF;
+			width: 20vw;
+			height: 10vh;
+			line-height: 10vh;
+			text-align: center;
+			z-index: 100000;
+			border-radius: 25px;
+			box-shadow: 0 6px 12px rgba(0,0,0,0.3);
+			border: 2px solid #FF6B7A;
+		}
+		#eju:hover {
+			transform: translateY(-2px);
+		}
+		
+		#eju:active {
+			transform: translateY(0px);
+		}
+
+	</style>
+</head>
+<body>
+	<div id="b1">&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp; 2</div>
+	<div id="p1"></div>
+	<div id="s1">+</div>
+	<div id="q1"></div>
+	<div id="f1">→</div>
+	<div id="s2"></div>
+	<div id="r1"></div>
+	<div id="f2" onclick="tranfor()">→</div>
+	<div id="p2"></div>
+	<div id="r2"></div>
+	<div id="c1">0</div>
+	<div id="p3" onclick="crea1()">+</div>
+	<div id="m1" onclick="resta1()">-</div>
+	<div id="q2"></div>
+	<div id="c2">0</div>
+	<div id="p4" onclick="crea2()">+</div>
+	<div id="m2" onclick="resta2()">-</div>
+	<div id="l1">REACTIVOS</div>
+	<div id="s3"></div>
+	<div id="c3">0</div>
+	<div id="e1"></div>
+	<div id="c4">0</div>
+	<div id="e2"></div>
+	<div id="c5">0</div>
+	<div id="l2">PRODUCTOS</div>
+	<div id="l3">EXCEDENTES</div>
+	<a href="REACCIONES QUESOSAS2.html"><div class="ejer" id="eju">COMIENZA</div></a>
+</body>
+<script>
+panes=2 
+quesos=1 
+i=0 
+n=0
+function crea1() {
+	contador=r1.innerHTML
+	contador+="<div class='hijo'>"+"</div>"
+	r1.innerHTML=contador
+	i++
+	c1.innerHTML=i
+}
+conta=0
+function resta1() {
+	i--
+	contador=""
+	x=0
+	while(x<i){
+	    contador+="<div class='hijo'> </div>"
+	    x++
+    }
+    y=0
+    while(y<n){
+	    contador+="<div class='hijo2'> </div>"
+	    y++
+    }
+    r1.innerHTML=contador
+    c1.innerHTML=i
+    }
+function crea2() {
+	contador=r1.innerHTML
+	contador+="<div class='hijo2'>"+"</div>"
+	r1.innerHTML=contador
+	n++
+	c2.innerHTML=n
+}
+conta=0
+function resta2() {
+	n--
+	contador=""
+	x=0
+	while(x<i){
+	    contador+="<div class='hijo'> </div>"
+	    x++
+    }
+    y=0
+    while(y<n){
+	    contador+="<div class='hijo2'> </div>"
+	    y++
+    }
+    r1.innerHTML=contador
+    c2.innerHTML=n
+	}
+
+function tranfor() {
+	pa=[0,0,0]
+	que=[0,0,0]
+	pa[0]=Math.trunc(i/2)
+	que[0]=Math.trunc(n/1)
+	pa[1]=i%2
+	que[1]=n%1
+	
+	sandwiches=0
+	panesExcedentes=0
+	quesosExcedentes=0
+	
+	if (pa[0]>que[0]) {
+		sandwiches = que[0];
+		panesExcedentes = i - que[0] * panes
+		quesosExcedentes = 0;
+	}
+	else if(que[0]>pa[0]){
+		sandwiches = pa[0];
+		panesExcedentes = 0;
+		quesosExcedentes = n - pa[0] * quesos
+	}
+	else{
+		sandwiches = pa[0];
+		panesExcedentes = i - pa[0] * panes
+		quesosExcedentes = n - pa[0] * quesos
+	}
+	
+	c3.innerHTML = sandwiches
+	c4.innerHTML = panesExcedentes
+	c5.innerHTML = quesosExcedentes
+
+	contador2 = ""
+	
+	z=0
+	while(z < sandwiches){
+		contador2 += "<div class='hijo3'> </div>"
+		z++
+	}
+	
+	p=0
+	while(p < panesExcedentes){
+		contador2 += "<div class='producto-pan'> </div>"
+		p++
+	}
+	
+	q=0;
+	while(q < quesosExcedentes){
+		contador2 += "<div class='producto-queso'> </div>"
+		q++
+	}
+	
+	p2.innerHTML = contador2
+}
+</script>
+</html>

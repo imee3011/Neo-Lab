@@ -1,0 +1,865 @@
+<!DOCTYPE html>
+<html>
+<head>
+	<title>Ejemplo de reacciones</title>
+	<style>
+		body {
+			background: url(fondo.png);
+			background-size: cover;
+			font-family: Arial Black;
+		}
+		#b1 {
+			position: absolute;
+			top: 0;
+			left: 0;
+			width: 100vw;
+			height: 8vh;
+			background: #4682B4;
+			font-size: 40px;
+			z-index: 100000;
+			display: flex;
+			align-items: center;
+			justify-content: center;
+			color: white;
+		}
+	
+		#s1 {
+			position: absolute;
+			top: 2vh;
+			left: 45vw;
+			font-size: 2vw;
+			color: #000000;
+			width: 3vw;
+			height: 5vh;
+			line-height: 5vh;
+			text-align: center;
+			z-index: 100001;
+		}
+		#f1 {
+			position: absolute;
+			top: 2vh;
+			left: 57vw;
+			font-size: 2vw;
+			color: #000000;
+			width: 3vw;
+			height: 5vh;
+			line-height: 5vh;
+			text-align: center;
+			z-index: 100001;
+		}
+	
+		#r1 {
+			position: absolute;
+			top: 10vh;
+			left: 5vw;
+			width: 45vw;
+			height: 40vh;
+			background: #FFFFFF;
+			z-index: 100000;
+			border: 1px solid #000000;
+			box-sizing: border-box;
+			overflow: hidden;
+			display: flex;
+			flex-wrap: wrap;
+			align-content: flex-start;
+		}
+		#f2 {
+			position: absolute;
+			top: 35vh;
+			left: 51vw;
+			background: royalblue;
+			font-size: 2vw;
+			color: #000000;
+			width: 3vw;
+			height: 3vh;
+			line-height: 3vh;
+			text-align: center;
+			z-index: 100000;
+		}
+		#p2 {
+			position: absolute;
+			top: 10vh;
+			left: 55vw;
+			width: 40vw;
+			height: 40vh;
+			background: #FFFFFF;
+			z-index: 100000;
+			border: 1px solid #000000;
+			display: flex;
+			flex-wrap: wrap;
+			align-content: flex-start;
+			overflow: hidden;
+		}
+		#r2 {
+			position: absolute;
+			top: 52vh;
+			left: 6vw;
+			width: 4vw;
+			height: 9vh;
+			background:url(pan.png);
+			background-size: cover;
+			display: flex;
+			z-index: 100001;
+		}
+		#c1 {
+			position: absolute;
+			top: 52vh;
+			left: 10vw;
+			font-size: 2vw;
+			color: #000000;
+			width: 5vw;
+			height: 5vh;
+			line-height: 5vh;
+			text-align: center;
+			z-index: 100001;
+		}
+		#p3 {
+			position: absolute;
+			top: 54vh;
+			left: 15vw;
+			font-size: 2vw;
+			background: royalblue;
+			color: #000000;
+			width: 3vw;
+			height: 4vh;
+			line-height: 3vh;
+			text-align: center;
+			z-index: 100001;
+		}
+		#m1 {
+			position: absolute;
+			top: 54vh;
+			left: 19vw;
+			font-size: 2vw;
+			background: royalblue;
+			color: #000000;
+			width: 3vw;
+			height: 3vh;
+			line-height: 3vh;
+			text-align: center;
+			z-index: 100001;
+		}
+		#q2 {
+			position: absolute;
+			top: 52vh;
+			left: 23vw;
+			width: 4vw;
+			height: 8vh;
+			background:url(queso.png);
+			background-size: cover;
+			display: flex;
+			z-index: 100001;
+		}
+		#c2 {
+			position: absolute;
+			top: 52vh;
+			left: 27vw;
+			font-size: 2vw;
+			color: #000000;
+			width: 5vw;
+			height: 5vh;
+			line-height: 5vh;
+			text-align: center;
+			z-index: 100001;
+		}
+		#p4 {
+			position: absolute;
+			top: 54vh;
+			left: 32vw;
+			font-size: 2vw;
+			background: royalblue;
+			color: #000000;
+			width: 3vw;
+			height: 4vh;
+			line-height: 3vh;
+			text-align: center;
+			z-index: 100001;
+		}
+		#m2 {
+			position: absolute;
+			top: 54vh;
+			left: 36vw;
+			font-size: 2vw;
+			background: royalblue;
+			color: #000000;
+			width: 3vw;
+			height: 3vh;
+			line-height: 3vh;
+			text-align: center;
+			z-index: 100001;
+		}
+		#l1 {
+			position: absolute;
+			top: 65vh;
+			left: 5vw;
+			font-size: 2vw;
+			color: #000000;
+			width: 45vw;
+			text-align: center;
+			z-index: 100000;
+		}
+		#s3 {
+			position: absolute;
+			top: 52vh;
+			left: 55vw;
+			width: 4vw;
+			height: 8vh;
+			background:url(sandu.png);
+			background-size: cover;
+			display: flex;
+			z-index: 100001;
+		}
+		#c3 {
+			position: absolute;
+			top: 52vh;
+			left: 60vw;
+			font-size: 2vw;
+			color: #000000;
+			width: 5vw;
+			height: 5vh;
+			line-height: 5vh;
+			text-align: center;
+			z-index: 100001;
+		}
+		#s4 {
+			position: absolute;
+			top: 52vh;
+			left: 65vw;
+			width: 4vw;
+			height: 8vh;
+			background:url(h2o.png);
+			background-size: cover;
+			display: flex;
+			z-index: 100001;
+		}
+		#c6 {
+			position: absolute;
+			top: 52vh;
+			left: 70vw;
+			font-size: 2vw;
+			color: #000000;
+			width: 5vw;
+			height: 5vh;
+			line-height: 5vh;
+			text-align: center;
+			z-index: 100001;
+		}
+		#e1 {
+			position: absolute;
+			top: 52vh;
+			left: 80vw;
+			width: 4vw;
+			height: 9vh;
+			background:url(pan.png);
+			background-size: cover;
+			display: flex;
+			z-index: 100001;
+		}
+		#c4 {
+			position: absolute;
+			top: 52vh;
+			left: 85vw;
+			font-size: 2vw;
+			color: #000000;
+			width: 5vw;
+			height: 5vh;
+			line-height: 5vh;
+			text-align: center;
+			z-index: 100001;
+		}
+		#e2 {
+			position: absolute;
+			top: 52vh;
+			left: 90vw;
+			width: 4vw;
+			height: 8vh;
+			background:url(queso.png);
+			background-size: cover;
+			display: flex;
+			z-index: 100001;
+		}
+		#c5 {
+			position: absolute;
+			top: 52vh;
+			left: 95vw;
+			font-size: 2vw;
+			color: #000000;
+			width: 5vw;
+			height: 5vh;
+			line-height: 5vh;
+			text-align: center;
+			z-index: 100001;
+		}
+		#l2 {
+			position: absolute;
+			top: 65vh;
+			left: 55vw;
+			font-size: 2vw;
+			color: #000000;
+			width: 20vw;
+			text-align: center;
+			z-index: 100000;
+		}
+		#l3 {
+			position: absolute;
+			top: 65vh;
+			left: 80vw;
+			font-size: 2vw;
+			color: #000000;
+			width: 20vw;
+			text-align: center;
+			z-index: 100000;
+		}
+		#e3 {
+			position: absolute;
+			top: 80vh;
+			left: 40vw;
+			font-size: 2vw;
+			background: #FF0000;
+			color: #FFFFFF;
+			width: 20vw;
+			height: 5vh;
+			line-height: 3vh;
+			text-align: center;
+			z-index: 100000;
+		}
+		#siguiente {
+			position: absolute;
+			top: 85vh;
+			left: 27vw;
+			font-size: 2vw;
+			background:#68F36F;
+			color: #FFFFFF;
+			width: 20vw;
+			height: 10vh;
+			line-height: 10vh;
+			text-align: center;
+			z-index: 100000;
+			border-radius: 25px;
+			box-shadow: 0 6px 12px rgba(0,0,0,0.3);
+			border: 2px solid #10C119;
+		}
+		#siguiente:hover {
+			transform: translateY(-2px);
+		}
+		
+		#siguiente:active {
+			transform: translateY(0px);
+		}
+		#ata {
+			position: absolute;
+			top: 85vh;
+			left: 50vw;
+			font-size: 2vw;
+			background: #EE6D6D;
+			color: #FFFFFF;
+			width: 20vw;
+			height: 10vh;
+			line-height: 10vh;
+			text-align: center;
+			z-index: 100000;
+			border-radius: 25px;
+			box-shadow: 0 6px 12px rgba(0,0,0,0.3);
+			border: 2px solid #C82909;
+		
+		}
+		#ata:hover {
+			transform: translateY(-2px);
+		}
+		
+		#ata:active {
+			transform: translateY(0px);
+		}
+
+		
+
+		@keyframes floatMolecule {
+			0% { transform: translateY(0px) rotate(0deg); }
+			25% { transform: translateY(-3px) rotate(1deg); }
+			50% { transform: translateY(-8px) rotate(0deg); }
+			75% { transform: translateY(-3px) rotate(-1deg); }
+			100% { transform: translateY(0px) rotate(0deg); }
+		}
+		
+		@keyframes shimmer {
+			0% { opacity: 0.8; }
+			50% { opacity: 1; }
+			100% { opacity: 0.8; }
+		}
+		
+		.hijo {
+			width: 1vw;
+			height: 1.5vh;
+			background-size: cover;
+			display: inline-flex;
+			margin: 2px;
+			font-size: 46px;
+			padding: 4vh;
+			z-index: 100000000;
+			flex-shrink: 1;
+			min-width: 0.5vw;
+			min-height: 0.8vh;
+			animation: floatMolecule 3s ease-in-out infinite, shimmer 2s ease-in-out infinite;
+		}
+		
+		.hijo2 {
+			width: 0.2vw;
+			height: 0.6vh;
+			background-size: cover;
+			display: inline-flex;
+			margin: 2px;
+			font-size: 46px;
+			padding: 4vh;
+			z-index: 100000000;
+			flex-shrink: 1;
+			min-width: 0.1vw;
+			min-height: 0.3vh;
+			animation: floatMolecule 2.5s ease-in-out infinite, shimmer 1.8s ease-in-out infinite;
+		}
+		
+		.hijo3 {
+			width: 0.2vw;
+			height: 0.6vh;
+			background-size: cover;
+			display: inline-flex;
+			margin: 2px;
+			font-size: 46px;
+			padding: 4vh;
+			z-index: 100000000;
+			flex-shrink: 1;
+			min-width: 0.1vw;
+			min-height: 0.3vh;
+			animation: floatMolecule 2.8s ease-in-out infinite, shimmer 2.2s ease-in-out infinite;
+		}
+		
+		.hijo4 {
+			width: 0.2vw;
+			height: 0.6vh;
+			background-size: cover;
+			display: inline-flex;
+			margin: 2px;
+			font-size: 46px;
+			padding: 4vh;
+			z-index: 100000000;
+			flex-shrink: 1;
+			min-width: 0.1vw;
+			min-height: 0.3vh;
+			animation: floatMolecule 3.2s ease-in-out infinite, shimmer 2.5s ease-in-out infinite;
+		}
+		
+		
+		#eju{
+			position: absolute;
+			top: 85vh;
+			left: 40vw;
+			font-size: 3vw;
+			background: #FF0000;
+			color: #FFFFFF;
+			width: 20vw;
+			height: 10vh;
+			line-height: 10vh;
+			text-align: center;
+			z-index: 100000;
+			cursor: pointer;
+		}
+		
+		.limite-alcanzado {
+			background-color: #ffcccc !important;
+			border: 2px solid #ff0000 !important;
+		}
+		.t2{
+			position: absolute;
+			top: 63vh;
+			left: 3vw;
+			z-index: 200000000000;
+
+		}
+		.t3{
+			position: absolute;
+			top: 60vh;
+			left: 12vw;
+			z-index: 4000000000000000;
+
+		}
+	</style>
+</head>
+<body>
+	<div id="b1"></div>
+	<div id="p1"></div>
+	<div id="q1"></div>
+
+	<div id="s2"></div>
+	<div id="r1"></div>
+	<div id="f2" onclick="tranfor()">→</div>
+	<div id="p2"></div>
+	<div id="r2"></div>
+	<div id="c1">0</div>
+	<div id="p3" onclick="crea1()">+</div>
+	<div id="m1" onclick="resta1()">-</div>
+	<div id="q2"></div>
+	<div id="c2">0</div>
+	<div id="p4" onclick="crea2()">+</div>
+	<div id="m2" onclick="resta2()">-</div>
+	<div id="l1">REACTIVOS</div>
+	<div id="s3"></div>
+	<div id="c3">0</div>
+	<div id="s4"></div>
+	<div id="c6">0</div>
+	<div id="e1"></div>
+	<div id="c4">0</div>
+	<div id="e2"></div>
+	<div id="c5">0</div>
+	<div id="l2">PRODUCTOS</div>
+	<div id="l3">EXCEDENTES</div>
+	<div id="siguiente" onclick="cambiarreaccion()">SIGUIENTE</div>
+	<a href="Loby.html"><div class="atras" id="ata">ATRAS</div></a>
+	<img src="tubo2.png" width="150px" height="200px" class="t2">
+	<img src="tubo3.png" width="70x" height="220px" class="t3">
+
+</body>
+<script>
+const MAX_MOLECULES =32
+
+reaccionactual=0
+reaccion1panes=2
+reaccion1quesos=1
+reaccion2panes=1
+reaccion2quesos=2
+reaccion3panes=1
+reaccion3quesos=2
+
+panes=2
+quesos=1
+i=0
+n=0
+
+function iniciarreaccionaletoria() {
+    reaccionactual=Math.floor(Math.random() * 3)
+    aplicarreaccion()
+}
+
+function aplicarreaccion() {
+    if (reaccionactual==0) {
+        panes=reaccion1panes
+        quesos=reaccion1quesos
+        b1.innerHTML="2 H₂ + O₂ → 2 H₂O"
+        r2.style.background="url(hidrogeno.png)"
+        q2.style.background="url(oxigeno.png)"
+        s3.style.background="url(h2o.png)"
+        s4.style.display="none"
+        e1.style.background="url(hidrogeno.png)"
+        e2.style.background="url(oxigeno.png)"
+        r2.style.backgroundSize="cover"
+        q2.style.backgroundSize="cover"
+        s3.style.backgroundSize="cover"
+        e1.style.backgroundSize="cover"
+        e2.style.backgroundSize="cover"
+    } 
+    else if (reaccionactual==1) {
+        panes=reaccion2panes
+        quesos=reaccion2quesos
+        b1.innerHTML="CH₄ + 2 O₂ → CO₂ + 2 H₂O"
+        r2.style.background="url(metano.png)"
+        q2.style.background="url(oxigeno.png)"
+        s3.style.background="url(co2.png)"
+        s4.style.background="url(h2o.png)"
+        s4.style.display="flex"
+        e1.style.background="url(metano.png)"
+        e2.style.background="url(oxigeno.png)"
+        r2.style.backgroundSize="cover"
+        q2.style.backgroundSize="cover"
+        s3.style.backgroundSize="cover"
+        s4.style.backgroundSize="cover"
+        e1.style.backgroundSize="cover"
+        e2.style.backgroundSize="cover"
+    }
+    else {
+        panes=reaccion3panes
+        quesos=reaccion3quesos
+        b1.innerHTML="1 SO₂ + 2 H₂ → 1 S + 2 H₂O"
+        r2.style.background="url(so2.png)"
+        q2.style.background="url(hidrogeno.png)"
+        s3.style.background="url(azufre.png)"
+        s4.style.background="url(h2o.png)"
+        s4.style.display="flex"
+        e1.style.background="url(so2.png)"
+        e2.style.background="url(hidrogeno.png)"
+        r2.style.backgroundSize="cover"
+        q2.style.backgroundSize="cover"
+        s3.style.backgroundSize="cover"
+        s4.style.backgroundSize="cover"
+        e1.style.backgroundSize="cover"
+        e2.style.backgroundSize="cover"
+    }
+    i=0
+    n=0
+    c1.innerHTML=i
+    c2.innerHTML=n
+    c3.innerHTML=0
+    c4.innerHTML=0
+    c5.innerHTML=0
+    c6.innerHTML=0
+    r1.innerHTML=""
+    p2.innerHTML=""
+    actualizarEstadoBotones()
+}
+
+function cambiarreaccion() {
+    reaccionactual=(reaccionactual + 1) % 3
+    aplicarreaccion()
+}
+
+function actualizarEstadoBotones() {
+    const p3 = document.getElementById('p3');
+    const p4 = document.getElementById('p4');
+    const r1 = document.getElementById('r1');
+    
+    if (i >= MAX_MOLECULES) {
+        p3.classList.add('limite-alcanzado');
+        p3.style.pointerEvents = 'none';
+    } else {
+        p3.classList.remove('limite-alcanzado');
+        p3.style.pointerEvents = 'auto';
+    }
+    
+    if (n >= MAX_MOLECULES) {
+        p4.classList.add('limite-alcanzado');
+        p4.style.pointerEvents = 'none';
+    } else {
+        p4.classList.remove('limite-alcanzado');
+        p4.style.pointerEvents = 'auto';
+    }
+    
+    if (i + n >= MAX_MOLECULES) {
+        r1.style.border = '3px solid #ff6b6b';
+    } else {
+        r1.style.border = '1px solid #000000';
+    }
+}
+
+iniciarreaccionaletoria()
+
+function crea1() {
+    if (i >= MAX_MOLECULES) return;
+    
+    contador=r1.innerHTML
+    if (reaccionactual==0) {
+        contador+="<div class='hijo' style='background: url(hidrogeno.png); background-size: cover;' id='h1'></div>"
+    } else if (reaccionactual==1) {
+        contador+="<div class='hijo' style='background: url(metano.png); background-size: cover;' id='h1'></div>"
+    } else {
+        contador+="<div class='hijo' style='background: url(so2.png); background-size: cover;' id='h1'></div>"
+    }
+    r1.innerHTML=contador
+    i++
+    c1.innerHTML=i
+    actualizarEstadoBotones()
+}
+
+function resta1() {
+    if (i > 0) {
+        i--
+        regenerarMoleculas()
+        c1.innerHTML=i
+        actualizarEstadoBotones()
+    }
+}
+
+function crea2() {
+    if (n >= MAX_MOLECULES) return;
+    
+    contador=r1.innerHTML
+    if (reaccionactual==0) {
+        contador+="<div class='hijo2' style='background: url(oxigeno.png); background-size: cover;' id='h2'></div>"
+    } else if (reaccionactual==1) {
+        contador+="<div class='hijo2' style='background: url(oxigeno.png); background-size: cover;' id='h2'></div>"
+    } else {
+        contador+="<div class='hijo2' style='background: url(hidrogeno.png); background-size: cover;' id='h2'></div>"
+    }
+    r1.innerHTML=contador
+    n++
+    c2.innerHTML=n
+    actualizarEstadoBotones()
+}
+
+function resta2() {
+    if (n > 0) {
+        n--
+        regenerarMoleculas()
+        c2.innerHTML=n
+        actualizarEstadoBotones()
+    }
+}
+
+function regenerarMoleculas() {
+    contador=""
+    
+    for(let x=0; x<i; x++){
+        if (reaccionactual==0) {
+            contador+="<div class='hijo' style='background: url(hidrogeno.png); background-size: cover;' id='h1'></div>"
+        } else if (reaccionactual==1) {
+            contador+="<div class='hijo' style='background: url(metano.png); background-size: cover;' id='h1'></div>"
+        } else {
+            contador+="<div class='hijo' style='background: url(so2.png); background-size: cover;' id='h1'></div>"
+        }
+    }
+    
+    for(let y=0; y<n; y++){
+        if (reaccionactual==0) {
+            contador+="<div class='hijo2' style='background: url(oxigeno.png); background-size: cover;' id='h2'></div>"
+        } else if (reaccionactual==1) {
+            contador+="<div class='hijo2' style='background: url(oxigeno.png); background-size: cover;' id='h2'></div>"
+        } else {
+            contador+="<div class='hijo2' style='background: url(hidrogeno.png); background-size: cover;' id='h2'></div>"
+        }
+    }
+    
+    r1.innerHTML=contador
+}
+
+function tranfor() {
+    pa=[0,0,0]
+    que=[0,0,0]
+    
+    if (reaccionactual==0) {
+        pa[0]=Math.trunc(i/2)  
+        que[0]=Math.trunc(n/1)  
+        
+        if (pa[0]>que[0]) {
+            pa[2]=i-que[0]*2 
+            que[2]=0
+            c3.innerHTML=que[0]*2
+            c6.innerHTML=0
+            c4.innerHTML=pa[2]
+            c5.innerHTML=que[2]
+        }
+        else if(que[0]>pa[0]){
+            que[2]=n-pa[0]*1 
+            pa[2]=0
+            c3.innerHTML=pa[0]*2
+            c6.innerHTML=0
+            c4.innerHTML=pa[2]
+            c5.innerHTML=que[2]
+        }
+        else{
+            pa[2]=i-pa[0]*2
+            que[2]=n-pa[0]*1
+            c3.innerHTML=pa[0]*2
+            c6.innerHTML=0
+            c4.innerHTML=pa[2]
+            c5.innerHTML=que[2]
+        }
+    }
+    else if (reaccionactual==1) {
+        pa[0]=Math.trunc(i/1)  
+        que[0]=Math.trunc(n/2) 
+        
+        if (pa[0]>que[0]) {
+            pa[2]=i-que[0]*1  
+            que[2]=0
+            c3.innerHTML=que[0]*1
+            c6.innerHTML=que[0]*2
+            c4.innerHTML=pa[2]
+            c5.innerHTML=que[2]
+        }
+        else if(que[0]>pa[0]){
+            que[2]=n-pa[0]*2 
+            pa[2]=0
+            c3.innerHTML=pa[0]*1
+            c6.innerHTML=pa[0]*2
+            c4.innerHTML=pa[2]
+            c5.innerHTML=que[2]
+        }
+        else{
+            pa[2]=i-pa[0]*1
+            que[2]=n-pa[0]*2
+            c3.innerHTML=pa[0]*1
+            c6.innerHTML=pa[0]*2
+            c4.innerHTML=pa[2]
+            c5.innerHTML=que[2]
+        }
+    }
+    else {
+        pa[0]=Math.trunc(i/1)  
+        que[0]=Math.trunc(n/2) 
+        
+        if (pa[0]>que[0]) {
+            pa[2]=i-que[0]*1  
+            que[2]=0
+            c3.innerHTML=que[0]*1
+            c6.innerHTML=que[0]*2
+            c4.innerHTML=pa[2]
+            c5.innerHTML=que[2]
+        }
+        else if(que[0]>pa[0]){
+            que[2]=n-pa[0]*2 
+            pa[2]=0
+            c3.innerHTML=pa[0]*1
+            c6.innerHTML=pa[0]*2
+            c4.innerHTML=pa[2]
+            c5.innerHTML=que[2]
+        }
+        else{
+            pa[2]=i-pa[0]*1
+            que[2]=n-pa[0]*2
+            c3.innerHTML=pa[0]*1
+            c6.innerHTML=pa[0]*2
+            c4.innerHTML=pa[2]
+            c5.innerHTML=que[2]
+        }
+    }
+    
+    contador2=""
+    z=0
+    productos1=parseInt(c3.innerHTML)
+    while(z<productos1){
+        if (reaccionactual==0) {
+            contador2+="<div class='hijo3' style='background: url(h2o.png); background-size: cover;' id='h3'></div>"
+        } else if (reaccionactual==1) {
+            contador2+="<div class='hijo3' style='background: url(co2.png); background-size: cover;' id='h3'></div>"
+        } else {
+            contador2+="<div class='hijo3' style='background: url(azufre.png); background-size: cover;' id='h3'></div>"
+        }
+        z++
+    }
+    
+    contador3=""
+    w=0
+    productos2=parseInt(c6.innerHTML)
+    while(w<productos2){
+        contador3+="<div class='hijo4' style='background: url(h2o.png); background-size: cover;' id='h4'></div>"
+        w++
+    }
+    
+    contador4=""
+    a=0
+    excedente1=parseInt(c4.innerHTML)
+    while(a<excedente1){
+        if (reaccionactual==0) {
+            contador4+="<div class='hijo' style='background: url(hidrogeno.png); background-size: cover;' id='h1'></div>"
+        } else if (reaccionactual==1) {
+            contador4+="<div class='hijo' style='background: url(metano.png); background-size: cover;' id='h1'></div>"
+        } else {
+            contador4+="<div class='hijo' style='background: url(so2.png); background-size: cover;' id='h1'></div>"
+        }
+        a++
+    }
+    
+    contador5=""
+    b=0
+    excedente2=parseInt(c5.innerHTML)
+    while(b<excedente2){
+        if (reaccionactual==0) {
+            contador5+="<div class='hijo2' style='background: url(oxigeno.png); background-size: cover;' id='h2'></div>"
+        } else if (reaccionactual==1) {
+            contador5+="<div class='hijo2' style='background: url(oxigeno.png); background-size: cover;' id='h2'></div>"
+        } else {
+            contador5+="<div class='hijo2' style='background: url(hidrogeno.png); background-size: cover;' id='h2'></div>"
+        }
+        b++
+    }
+    
+    p2.innerHTML=contador2+contador3+contador4+contador5
+}
+</script>
+</html>
